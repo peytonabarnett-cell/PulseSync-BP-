@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">PulseSync BP</string>
+    <string name="privacy_policy_title">PulseSync BP Privacy &amp; Health Connect</string>
+
+    <!-- Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_trends">Trends</string>
+    <string name="nav_sim">Sim</string>
+    <string name="nav_connect">Health Connect</string>
+
+    <!-- Sensor & Medical Disclaimers -->
+    <string name="medical_disclaimer_title">Clinical &amp; Hardware Accuracy Notice</string>
+    <string name="medical_disclaimer_body">Android fingerprint sensors verify identity only and do not measure blood pressure. The optical camera scanner measures fingertip pulse rate (BPM) and waveform. Always pair readings with a validated blood pressure cuff for systolic and diastolic mmHg values. PulseSync BP is for wellness tracking and is not a medical diagnostic device.</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_header_title">Fingertip Vitals Scanner</string>
+    <string name="scan_mode_optical">Optical Pulse Scan</string>
+    <string name="scan_mode_cuff">Cuff + Fingerprint Log</string>
+    <string name="fingerprint_verify_cta">Verify Fingerprint</string>
+    <string name="fingerprint_verified_badge">Fingerprint Verified</string>
+    <string name="start_optical_scan">Start Optical Pulse Scan</string>
+    <string name="stop_optical_scan">Finish Scan</string>
+    <string name="camera_permission_needed">Camera permission is needed to read your fingertip optical pulse waveform using the rear camera and flash.</string>
+    <string name="grant_camera_permission">Allow Camera Access</string>
+    <string name="save_and_sync_cta">Verify &amp; Sync to Health Connect</string>
+    <string name="save_local_cta">Save Reading</string>
+
+    <!-- Trends Screen -->
+    <string name="trends_header_title">Blood Pressure Trends</string>
+    <string name="empty_readings_title">No blood pressure readings yet</string>
+    <string name="empty_readings_body">Use the Scan tab to record an optical fingertip pulse and cuff reading, or import existing vitals from Google Health Connect.</string>
+    <string name="import_health_connect">Import from Health Connect</string>
+    <string name="sync_pending_cta">Sync Pending</string>
+
+    <!-- Health Connect Screen -->
+    <string name="connect_header_title">Google Health Connect</string>
+    <string name="grant_hc_permissions">Grant Health Connect Permissions</string>
+    <string name="open_hc_settings">Open Health Connect</string>
+    <string name="install_hc_prompt">Update or Install Health Connect</string>
+    <string name="biometric_lock_title">Fingerprint App Lock</string>
+    <string name="biometric_lock_desc">Require fingerprint or device biometric verification when opening PulseSync BP.</string>
+    <string name="biometric_per_scan_title">Verify Fingerprint Before Syncing</string>
+    <string name="biometric_per_scan_desc">Sign each logged blood pressure reading with a biometric identity check.</string>
+    <string name="widget_description">Latest blood pressure reading and quick scanner shortcut</string>
+</resources>

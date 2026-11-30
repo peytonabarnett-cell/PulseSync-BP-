@@ -1,0 +1,6 @@
+{
+  "name": "PulseSync BP",
+  "description": "Biometric-verified fingertip optical pulse scanner and blood pressure tracker with two-way Google Health Connect sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
